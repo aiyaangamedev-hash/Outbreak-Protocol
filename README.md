@@ -45,11 +45,6 @@ Navigate through hostile environments, avoid enemy detection, and reach the exit
 
 ---
 
-## Gameplay Preview
-![Gameplay](./media/Spy.gif)
-
----
-
 ## Screenshots
 
 <img width="1477" height="880" alt="image" src="https://github.com/user-attachments/assets/6e646ff7-a4e7-48e8-9e7e-274b67bacc72" />
