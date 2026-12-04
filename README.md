@@ -46,8 +46,7 @@ Navigate through hostile environments, avoid enemy detection, and reach the exit
 ---
 
 ## Gameplay Preview
-
-> Add a gameplay GIF here.
+![Gameplay](media/gameplay.gif)
 
 ---
 
